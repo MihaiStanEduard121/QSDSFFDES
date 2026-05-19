@@ -1,0 +1,6 @@
+{
+  "name": "CityLens AI",
+  "description": "Snap a photo of any city landmark to discover its history and stories with AI-powered recognition and search grounding.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
